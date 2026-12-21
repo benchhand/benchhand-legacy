@@ -5,7 +5,7 @@
 # /// script
 # requires-python = "==3.12.*"
 # dependencies = [
-#     "build123d==0.13.0",
+#     "build123d==0.14.0",
 #     "cadquery-ocp-novtk==8.0.1.1.0",
 #     "bd_warehouse==0.4.0",
 #     "ocp_viewer==1.2.0",
