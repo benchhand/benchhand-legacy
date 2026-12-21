@@ -4,7 +4,7 @@
 
 # /// script
 # requires-python = ">=3.12,<3.15"
-# dependencies = ["pyyaml>=6.0", "imageio-ffmpeg==0.6.0"]
+# dependencies = ["pyyaml>=6.0", "imageio-ffmpeg==0.8.2"]
 # ///
 """Plan and render the motion of a built cad-model version: coverage check, animated GLB, frames,
 contact sheet, MP4, and an optional FreeCAD cross-check of the coupling laws.
