@@ -8,6 +8,13 @@
 - Extend fits/stack-up, assembly access/play and static FEA to bind results to recorded configurations and evidence. Worst-case governs collision/binding/lost function/critical fit; RSS requires justified assumptions. Geometry, plans and simulation do not establish physical performance or regulatory certification; no CAM/toolpaths or equipment operation are provided.
 - Add pinned, development-only mypy. CI checks every changed/new feature production module against an incremental baseline and strictly checks new pure modules; see `cad-mfg-intent/U8F-notes.md` for scope and results.
 
+## [0.2.1](https://github.com/benchhand/benchhand/compare/v0.2.0...v0.2.1) (2026-12-21)
+
+
+### Fixes
+
+* **deps:** update dependency imageio-ffmpeg to v0.8.2 ([#377](https://github.com/benchhand/benchhand/issues/377)) ([3f6c855](https://github.com/benchhand/benchhand/commit/3f6c855581270d976f61b019692bdfaccc94bca9))
+
 ## [0.2.0](https://github.com/benchhand/benchhand/compare/v0.1.1...v0.2.0) (2026-11-28)
 
 
